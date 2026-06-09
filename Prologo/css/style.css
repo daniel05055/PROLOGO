@@ -1,0 +1,391 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    font-family: "Arimo", sans-serif;
+    color: white;
+    background-color: #f9fafc;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: "Prompt", sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+a:visited {
+    text-decoration: none;
+}
+
+.bg-header {
+    background-color: #d40000;
+}
+
+.navbar-collapse {
+    background-color: #d40000;
+}
+
+.navbar-toggler {
+    border-color: white;
+}
+
+.navbar-toggler-icon{
+    filter: invert(1);
+}
+
+.navbar {
+    height: 90px;
+    font-size: 20px;
+    z-index: 1;
+}
+
+.navbar-nav {
+    align-items: center;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    color: white;
+}
+
+.nav-link:visited {
+    color: white;
+}
+
+.banner-home {
+    height: 540px;
+    width: 100%;
+    background-image: url("../immagini/Banner-home_2.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.bg-banner-home {
+    background-color: #f9fafc;
+}
+
+.titolone {
+    color: #d40000;
+    text-align: center;
+}
+
+.link-grigi {
+    color: dimgray;
+    text-decoration: none;
+}
+
+.link-grigi:hover {
+    color: dimgray;
+}
+
+.link-grigi:visited {
+    color: dimgray;
+}
+
+
+.sfondo-footer {
+    background-color: #d40000;
+}
+
+.footer {
+    padding-top: 100px;
+    padding-bottom: 40px;
+}
+
+.frase-footer {
+    color: white;
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.linea-footer {
+    width: 120px;
+    height: 2px;
+    background-color: white;
+    margin: 30px auto;
+    opacity: 0.5;
+}
+
+.link-footer {
+    color: white;
+    text-decoration: none;
+}
+
+.link-footer:hover{
+    color: white;
+}
+
+.link-footer::after{
+    color: white;
+}
+
+.social-footer:hover {
+    color: white;
+}
+
+.chiusura-footer {
+    color: white;
+}
+
+
+.titolo-t {
+    color: #d40000;
+    font-weight: 700;
+    margin-bottom: 60px;
+}
+
+.linea-verticale {
+    width: 3px;
+    height: 100%;
+    background-color: #d40000;
+    margin: 0 auto;
+}
+
+.titoletti-t {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.box-t {
+    width: 60%;
+    margin: 0 auto;
+    background-color: white;
+    color: black;
+    padding: 20px;
+    border-left: 4px solid #d40000;
+    border-right: 4px solid #d40000;
+    text-align: left;
+}
+
+.anno-t {
+    font-weight: 700;
+    color: #d40000;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.contenuto-t {
+    width: 600px;
+    background-color: white;
+    color: black;
+    padding: 20px;
+    border-left: 3px solid #d40000;
+}
+
+.contenuto-t h4 {
+    margin-bottom: 10px;
+    color: #d40000;
+}
+
+
+.titolo-e {
+    color: #d40000;
+    text-align: center;
+}
+
+.titolo-e p {
+    color: dimgray;
+}
+
+.blocco-box {
+    width: 90%;
+    margin: 60px auto;
+    position: relative;
+    background-color: #f9fafc;
+    padding: 30px;
+    border-left: 5px solid #d40000;
+}
+
+.numero-box {
+    font-size: 64px;
+    font-weight: 700;
+    color: rgba(212,0,0,0.2);
+    top: 10px;
+}
+
+.sinistra {
+    text-align: left;
+}
+
+.destra {
+    text-align: right;
+    border-left: none;
+    border-right: 5px solid #d40000;
+}
+
+.testo-box {
+    color: dimgray;
+}
+
+.titolo-box-e h3 {
+    color: #d40000;
+}
+
+.accordion {
+    color: dimgray;
+}
+
+.accordion-button {
+    background-color: rgba(212,0,0,0.2);
+    box-shadow: none;
+}
+
+.accordion-button:not(.collapsed){
+    background-color: rgba(212,0,0,0.2);
+    color: dimgray;
+    box-shadow: none;
+}
+
+.accordion-body {
+    color: dimgrey;
+}
+
+
+.banner-agem {
+    height: 800px;
+    background-image: url("../immagini/banner_agem.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.testo-agem {
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 999;
+}
+
+.titolo-agem {
+    color: #d40000;
+    font-size: 96px;
+    letter-spacing: 10px;
+}
+
+.sottotitolo-agem {
+    color: dimgrey;
+    margin-top: 20px;
+}
+
+
+.titolo-sezione-p {
+    color: #d40000;
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+.testo-sezione-p {
+    color: dimgray;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.evidenza {
+    color: dimgray;
+    font-size: 21px;
+}
+
+.immagine-agem {
+    border-radius: 10px;
+}
+
+.fascia-agem{
+    margin-top: 100px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-color: #d40000;
+}
+
+.box-fascia{
+    padding: 50px 20px;
+    border: 2px solid white;
+    text-align: center;
+    background-color: rgba(255,255,255,0.02);
+}
+
+.box-fascia p{
+    color: white;
+    font-size: 19px;
+    letter-spacing: 2px;
+}
+
+.cta-agem{
+    padding-top: 150px;
+    padding-bottom: 150px;
+    background-color: #f9fafc;
+}
+
+.titolo-cta{
+    color: #d40000;
+    font-size: 48px;
+    margin-bottom: 50px;
+}
+
+.bottone-agem{
+    padding: 18px 50px;
+    border: 1px solid dimgray;
+    color: dimgray;
+    text-decoration: none;
+    letter-spacing: 3px;
+    transition: 0.3s;
+}
+
+.bottone-agem:hover{
+    background-color: #d40000;
+    color: white;
+}
+
+
+.titolo-b {
+    color: #d40000;
+}
+
+.sottotitolo-b {
+    color: dimgrey;
+    font-size: 18px;
+}
+
+.titolo-date {
+    color: #d40000;
+}
+
+.scritte-date {
+    color: white;
+}
+
+.card-biglietti {
+    height: 100%;
+}
+
+.bottoni-b {
+    width: 100%;
+}
+
+.titolo-info {
+    color: #d40000;
+}
+
+.info {
+    color: dimgrey;
+}
+
+.info h4 {
+    color: #d40000;
+}
